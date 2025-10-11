@@ -1,5 +1,6 @@
 # BCal---UCLA-AI-Meal-Plans
 BCal is an AI-powered nutrition assistant designed specifically for UCLA students to optimize their dining hall meal planning. Using Google Gemini 2.5 LLM and real UCLA dining data, BCal provides personalized meal recommendations that help students achieve their health and fitness goals while navigating campus dining options.
+
 Inspiration
 UCLA students often struggle with: Nutrition Confusion: Not knowing which dining hall foods meet their health goals Time Constraints: Difficulty planning balanced meals between classes Goal Achievement: Hitting specific calorie and protein targets for fitness Dietary Navigation: Finding suitable options for dietary restrictions
 
@@ -14,6 +15,6 @@ Comprehensive Nutrition Data Real UCLA Menu Items: Uses actual De Neve dining ha
 
 How we built it
 Technology Stack Frontend: Streamlit (Python web framework)
-AI/ML: Amazon Bedrock with Nova Lite LLM Backend: Python with dataclasses and CSV data processing Cloud: AWS (Bedrock API integration) Core Components Data Layer: Food dataclass with nutrition facts and dining location tags Business Logic: TDEE calculation, macro targeting, and meal planning algorithms AI Layer: Natural language processing for intent extraction and preference understanding UI Layer: Interactive chat interface with real-time meal plan generation
+AI/ML: Google Gemini 2.5 LLM Backend: Python with dataclasses and CSV data processing Data Layer: Food dataclass with nutrition facts and dining location tags Business Logic: TDEE calculation, macro targeting, and meal planning algorithms AI Layer: Natural language processing for intent extraction and preference understanding UI Layer: Interactive chat interface with real-time meal plan generation
 
 Smart Algorithms Protein-First Planning: Prioritizes high-protein foods when protein targets are specified Calorie Optimization: Fills remaining calories to hit targets within 10-15% accuracy Preference Filtering: Applies dietary restrictions and food preferences before selection
